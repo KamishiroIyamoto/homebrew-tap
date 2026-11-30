@@ -1,11 +1,11 @@
 cask "mtproxy-checker" do
   arch arm: "arm64", intel: "amd64"
 
-  version "2.0.1"
-  sha256 arm:   "dacb226abc10ec6db3418d5168304b6585acff25370f63490523a1fa8bc450b1",
-         intel: "e9754bb9a8c90101ba53f7d60410b410ff61b8624290105ac8a3c48a28069825"
+  version "2.0.2"
+  sha256 arm:   "ca5ba0fe815ea961dadbeb2df0ad4fa3c82769f0c21d8fb9712d996eab8b3344",
+         intel: "6c66a9e17d86ce9be57e67ae1810f8101873a37da8a80d437e5b7cc0af0728e0"
 
-  url "https://github.com/KamishiroIyamoto/mtproxy-checker/releases/download/v2.0.1/mtproxy-checker_#{version}_darwin_#{arch}.tar.gz"
+  url "https://github.com/KamishiroIyamoto/mtproxy-checker/releases/download/v2.0.2/mtproxy-checker_#{version}_darwin_#{arch}.tar.gz"
   name "mtproxy-checker"
   desc "A small Go utility that checks which MTProto proxies work"
   homepage "https://github.com/KamishiroIyamoto/mtproxy-checker"
